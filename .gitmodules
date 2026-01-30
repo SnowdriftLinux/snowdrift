@@ -1,0 +1,3 @@
+[submodule "AppConfig"]
+	path = fex/AppConfig
+	url = https://github.com/FEX-Emu/AppConfig
